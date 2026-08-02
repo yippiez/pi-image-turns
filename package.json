@@ -1,0 +1,30 @@
+{
+  "name": "pi-image-turns",
+  "version": "0.1.0",
+  "description": "Render images referenced by recent Pi assistant turns.",
+  "type": "module",
+  "keywords": [
+    "pi-package"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yippiez/pi-image-turns.git"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/pi-image-turns/index.ts"
+    ]
+  }
+}
